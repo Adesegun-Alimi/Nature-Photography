@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Photography Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <h1>Nature Photography Gallery</h1>
+  </header>
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="img 1.jpg" alt="Forest at sunrise" loading="lazy">
+      <div class="caption">Sunrise in the Enchanted Forest</div>
+    </div>
+    <div class="gallery-item">
+      <img src="img 2.webp" alt="Mountain landscape" loading="lazy">
+      <div class="caption">Majestic Peaks of Serenity</div>
+    </div>
+    <div class="gallery-item">
+      <img src="img 3.jpg" alt="Ocean waves" loading="lazy">
+      <div class="caption">Rhythm of the Sea</div>
+    </div>
+    <div class="gallery-item">
+      <img src="img 4.jpg" alt="Cascading waterfall" loading="lazy">
+      <div class="caption">Whispers of the Waterfall</div>
+    </div>
+    <div class="gallery-item">
+      <img src="img 5.jpg" alt="Wildflower meadow" loading="lazy">
+      <div class="caption">Blooming in the Golden Hour</div>
+    </div>
+    <div class="gallery-item">
+      <img src="img 6.jpg" alt="Snowy mountain path" loading="lazy">
+      <div class="caption">Journey Through the Snow</div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-caption">
+    <span class="close" tabindex="0" aria-label="Close">&times;</span>
+    <img id="modal-image" src="" alt="Modal Image">
+    <div class="modal-caption" id="modal-caption"></div>
+    <button class="nav prev" id="prev" aria-label="Previous image">&larr;</button>
+    <button class="nav next" id="next" aria-label="Next image">&rarr;</button>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 CodebyGideon. All rights reserved.</p>
+    <ul>
+      <li>Email: <a href="mailto:a*****n@gmail.com">a*****n@gmail.com</a></li>
+      <li>Phone: <a href="tel:+234****84">+234 *** **** 5584</a></li>
+      <li>Address: Lagos, Nigeria</li>
+    </ul>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
